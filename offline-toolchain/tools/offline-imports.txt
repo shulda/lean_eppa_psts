@@ -24,3 +24,6 @@ Mathlib.Data.Rat.BigOperators
 Mathlib.Logic.Equiv.Fintype
 Mathlib.Algebra.Order.BigOperators.Group.Finset
 Mathlib.Data.Nat.Choose.Sum
+Mathlib.Combinatorics.HalesJewett
+Mathlib.Topology.Clopen
+Mathlib.Data.List.OfFn

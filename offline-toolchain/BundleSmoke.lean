@@ -1,3 +1,6 @@
+import Mathlib.Combinatorics.HalesJewett
+import Mathlib.Topology.Clopen
+import Mathlib.Data.List.OfFn
 import Mathlib.Tactic
 import Mathlib.Combinatorics.SetFamily.HarrisKleitman
 import Mathlib.GroupTheory.PGroup
