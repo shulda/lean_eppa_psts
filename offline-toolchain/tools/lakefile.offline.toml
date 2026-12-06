@@ -1,0 +1,8 @@
+name = "offline_mathlib"
+version = "0.1.0"
+defaultTargets = ["BundleSmoke"]
+[leanOptions]
+autoImplicit = false
+[[lean_lib]]
+name = "BundleSmoke"
+allowNonModules = true
