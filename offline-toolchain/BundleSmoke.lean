@@ -1,3 +1,8 @@
+import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Matrix.PosDef
+import Mathlib.Analysis.InnerProductSpace.GramMatrix
+import Mathlib.Analysis.Convex.Topology
+import Mathlib.Analysis.Convex.Combination
 import Mathlib.Combinatorics.HalesJewett
 import Mathlib.Topology.Clopen
 import Mathlib.Data.List.OfFn

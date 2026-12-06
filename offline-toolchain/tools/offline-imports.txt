@@ -27,3 +27,8 @@ Mathlib.Data.Nat.Choose.Sum
 Mathlib.Combinatorics.HalesJewett
 Mathlib.Topology.Clopen
 Mathlib.Data.List.OfFn
+Mathlib.Probability.Distributions.Gaussian.Multivariate
+Mathlib.Analysis.Matrix.PosDef
+Mathlib.Analysis.InnerProductSpace.GramMatrix
+Mathlib.Analysis.Convex.Topology
+Mathlib.Analysis.Convex.Combination
